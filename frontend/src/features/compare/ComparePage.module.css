@@ -1,0 +1,160 @@
+.page { display: flex; flex-direction: column; gap: 2rem; }
+
+.heading { }
+.title { font-family: var(--font-mono); font-size: 1.6rem; font-weight: 700; letter-spacing: -0.04em; }
+.subtitle { color: var(--text-secondary); margin-top: 0.25rem; }
+
+.controls { display: flex; flex-direction: column; gap: 1.25rem; }
+
+.algoRow { display: flex; gap: 0.4rem; flex-wrap: wrap; }
+
+.algoBtn {
+  background: none;
+  border: 1px solid var(--bg-border);
+  color: var(--text-secondary);
+  cursor: pointer;
+  border-radius: var(--radius-sm);
+  padding: 0.3rem 0.9rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  transition: all var(--transition);
+}
+.algoBtn:hover { color: var(--text-primary); border-color: var(--accent-dim); }
+.algoBtnActive { color: var(--accent); border-color: var(--accent); background: var(--accent-glow); }
+
+.inputs { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+
+.inputBlock { display: flex; flex-direction: column; gap: 0.4rem; }
+
+.inputLabel {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--text-muted);
+}
+
+.textarea {
+  background: var(--bg-surface);
+  border: 1px solid var(--bg-border);
+  border-radius: var(--radius-md);
+  color: var(--text-primary);
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  padding: 0.75rem;
+  resize: vertical;
+  transition: border-color var(--transition);
+  outline: none;
+}
+.textarea:focus { border-color: var(--accent-dim); }
+.textarea::placeholder { color: var(--text-muted); }
+
+.computeBtn {
+  align-self: flex-start;
+  background: var(--accent);
+  border: none;
+  color: var(--bg-base);
+  cursor: pointer;
+  border-radius: var(--radius-sm);
+  padding: 0.55rem 1.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  transition: opacity var(--transition);
+}
+.computeBtn:hover { opacity: 0.85; }
+.computeBtn:disabled { opacity: 0.4; cursor: not-allowed; }
+
+.error {
+  color: var(--danger); font-family: var(--font-mono); font-size: 0.82rem;
+  padding: 0.65rem 1rem;
+  background: var(--danger-dim);
+  border: 1px solid var(--danger);
+  border-radius: var(--radius-md);
+}
+
+.results { display: flex; flex-direction: column; gap: 1rem; }
+
+.statusBanner {
+  padding: 0.7rem 1rem;
+  border-radius: var(--radius-md);
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+}
+
+.statusMatch {
+  color: var(--accent);
+  background: var(--accent-glow);
+  padding: 0.7rem 1rem;
+  border-radius: var(--radius-md);
+  display: block;
+  border: 1px solid var(--accent-dim);
+}
+
+.statusDiff {
+  color: var(--warning);
+  background: var(--warning-dim);
+  padding: 0.7rem 1rem;
+  border-radius: var(--radius-md);
+  display: block;
+  border: 1px solid var(--warning-dim);
+}
+
+.diffBlock {
+  background: var(--bg-surface);
+  border: 1px solid var(--bg-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.diffLabel {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--text-muted);
+  padding: 0.45rem 0.9rem;
+  border-bottom: 1px solid var(--bg-border);
+  background: var(--bg-raised);
+}
+
+.diffLine {
+  display: block;
+  padding: 0.65rem 0.9rem;
+  font-size: 0.78rem;
+  word-break: break-all;
+  line-height: 1.8;
+}
+
+.charMatch { color: var(--text-secondary); }
+.charDiff {
+  color: var(--bg-base);
+  background: var(--warning);
+  border-radius: 2px;
+  padding: 0 1px;
+}
+
+.learnBox {
+  padding: 1.1rem 1.25rem;
+  background: var(--bg-raised);
+  border: 1px solid var(--bg-border);
+  border-left: 3px solid var(--accent);
+  border-radius: var(--radius-md);
+}
+.learnTitle {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+  margin-bottom: 0.5rem;
+}
+.learnBox p {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+.learnBox strong { color: var(--text-primary); }

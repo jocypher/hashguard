@@ -1,0 +1,39 @@
+{
+  "name": "hashguard-backend",
+  "version": "1.0.0",
+  "description": "HashGuard - File Integrity Check API",
+  "main": "dist/main.js",
+  "scripts": {
+    "dev": "nodemon dist/server.js",
+    "build": "tsc",
+    "start": "node dist/main.js",
+    "migration:generate": "typeorm migration:generate -d src/db/data-source.ts",
+    "migration:run": "typeorm migration:run -d src/db/data-source.ts",
+    "migration:revert": "typeorm migration:revert -d src/db/data-source.ts"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-async-errors": "^3.1.1",
+    "helmet": "^7.1.0",
+    "morgan": "^1.10.0",
+    "multer": "^1.4.5-lts.1",
+    "pg": "^8.12.0",
+    "reflect-metadata": "^0.2.2",
+    "typeorm": "^0.3.20",
+    "uuid": "^10.0.0",
+    "winston": "^3.13.0"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.21",
+    "@types/morgan": "^1.9.9",
+    "@types/multer": "^1.4.11",
+    "@types/node": "^20.14.9",
+    "@types/uuid": "^10.0.0",
+    "nodemon": "^3.1.14",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.5.3"
+  }
+}
